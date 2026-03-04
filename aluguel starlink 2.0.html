@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starlink 20MB - Zona Rural Tefé</title>
+
+    <!-- Google Font chamativa -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(180deg, #000000, #0a0f2c);
+            color: white;
+        }
+
+        header{
+            text-align:center;
+            padding:40px 20px;
+        }
+
+        header img{
+            width:180px;
+            margin-bottom:20px;
+        }
+
+        h1{
+            font-family:'Orbitron', sans-serif;
+            font-size:42px;
+            color:#00b3ff;
+            margin-bottom:10px;
+        }
+
+        h2{
+            font-weight:300;
+            font-size:20px;
+            color:#ccc;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:25px;
+            padding:15px 30px;
+            background:#00b3ff;
+            color:black;
+            font-weight:600;
+            border-radius:30px;
+            text-decoration:none;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:#0077ff;
+            transform:scale(1.05);
+        }
+
+        section{
+            padding:60px 20px;
+            text-align:center;
+        }
+
+        .beneficios{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:30px;
+            margin-top:40px;
+        }
+
+        .card{
+            background:#111633;
+            padding:30px;
+            border-radius:15px;
+            width:250px;
+            box-shadow:0 0 15px rgba(0, 179, 255, 0.3);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .preco{
+            background:#001f3f;
+            padding:50px 20px;
+        }
+
+        .valor{
+            font-size:50px;
+            color:#00b3ff;
+            font-weight:700;
+        }
+
+        footer{
+            background:black;
+            padding:30px;
+            text-align:center;
+            font-size:14px;
+        }
+
+        .contador{
+            margin-top:20px;
+            color:#ff4d4d;
+            font-weight:600;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <!-- Logo oficial Starlink -->
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0a/Starlink_Logo.svg" alt="Starlink Logo">
+
+    <h1>Aluguel de Internet Starlink 20MB</h1>
+    <h2>Internet rápida e estável para Zona Rural de Tefé - AM 🚀</h2>
+
+    <a href="https://wa.me/5597984244128" class="btn">Falar no WhatsApp</a>
+
+    <div class="contador">
+        ⚠️ Apenas <span id="vagas">7</span> vagas disponíveis esse mês!
+    </div>
+
+</header>
+
+<section>
+
+    <h1>Por que escolher nosso plano?</h1>
+
+    <div class="beneficios">
+        <div class="card">
+            🚀 <h3>Internet Rápida</h3>
+            <p>20MB estáveis para estudar, trabalhar e assistir sem travar.</p>
+        </div>
+
+        <div class="card">
+            🌾 <h3>Ideal Zona Rural</h3>
+            <p>Conexão via satélite que funciona onde outras não chegam.</p>
+        </div>
+
+        <div class="card">
+            🔧 <h3>Instalação Fácil</h3>
+            <p>Instalação rápida e suporte especializado.</p>
+        </div>
+
+        <div class="card">
+            ⚡ <h3>Suporte Rápido</h3>
+            <p>Atendimento direto e sem enrolação.</p>
+        </div>
+    </div>
+
+</section>
+
+<section class="preco">
+
+    <h1>Plano 20MB</h1>
+    <p class="valor">R$ 150,00 / mês</p>
+    <p>Sem burocracia. Sem consulta ao SPC. Ativação rápida.</p>
+
+    <a href="https://wa.me/5597991412676" class="btn">Quero contratar agora</a>
+
+</section>
+
+<section>
+
+    <h1>Oferta Especial para Tefé!</h1>
+    <p>
+        Se você mora na zona rural, sítio, ramal ou comunidade afastada,
+        essa é sua chance de ter internet de verdade!
+        Trabalhe online, estude sem travar e tenha conexão estável
+        mesmo em áreas onde outras operadoras não chegam.
+    </p>
+
+</section>
+
+<footer>
+
+    <p><strong>Contato:</strong></p>
+    <p>📞 (97) 98424-4128</p>
+    <p>📞 (97) 99141-2676</p>
+
+    <p>Instagram:</p>
+    <p>@jhonata.rb.creative</p>
+    <p>@jh_7xis</p>
+
+    <p style="margin-top:20px;">
+        © 2026 - Starlink Zona Rural Tefé
+    </p>
+
+</footer>
+
+<script>
+    // Simulação de vagas diminuindo (estratégia de urgência)
+    let vagas = 7;
+    setInterval(()=>{
+        if(vagas > 3){
+            vagas--;
+            document.getElementById("vagas").innerText = vagas;
+        }
+    }, 8000);
+</script>
+
+</body>
+</html>
